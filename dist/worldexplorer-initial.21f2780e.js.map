@@ -1,0 +1,1 @@
+{"mappings":"AAAA,QAAQ,GAAG,CAAC;AAEZ,QAAQ,GAAG,CAAC","sources":["src/world-explorer.ts"],"sourcesContent":["console.log(\"WorldExplorer - Loading...\");\n\nconsole.log(\"WorldExplorer loaded\");\n"],"names":[],"version":3,"file":"worldexplorer-initial.21f2780e.js.map","sourceRoot":"/__parcel_source_root/"}
